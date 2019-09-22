@@ -14,7 +14,7 @@ Example: `ZMPT101B voltageSensor(A0, 50);`
 
 # 4. Calibration procedure:
 
-Enter the instruction in the Setup function:
+Enter the instruction in the Setup function
 
 `voltageSensor.calibrate(220);`
 
