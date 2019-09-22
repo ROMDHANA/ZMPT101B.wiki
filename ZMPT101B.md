@@ -2,7 +2,7 @@ Welcome to the ZMPT101B-module wiki!
 # 1. Setup
 [Download the library](https://github.com/ROMDHANA/ZMPT101B-module)
 # 2. Load the library into an arduino program:
-#include <ZMPT101B.h>
+`#include <ZMPT101B.h>`
 # 3. Initialisation of the ZMPT101B-module
 ZMPT101B voltageSensor(**PIN**, **FREQ**);
 
